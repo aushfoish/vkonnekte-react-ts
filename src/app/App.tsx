@@ -35,6 +35,22 @@ const router = createBrowserRouter([
           return { Component: AuthorizationPage };
         },
       },
+      {
+        path: "users",
+        lazy: async () => {
+          const { UsersList } =
+            await import("@/pages/users/ui/UsersList");
+          return { Component: UsersList };
+        },
+      },
+      {
+        path: "feed",
+        lazy: async () => {
+          const { FeedPage } =
+            await import("@/pages/feed/ui/FeedPage");
+          return { Component: FeedPage };
+        },
+      },
     ],
   },
 ]);

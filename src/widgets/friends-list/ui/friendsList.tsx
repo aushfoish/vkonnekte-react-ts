@@ -1,27 +1,18 @@
 import { FriendItem } from "@/entities/user";
-import { useFetchFriends } from "@/entities/user/model/useFetchFriends";
+import { useFetchUserlist } from "@/entities/user/model/useFetchUserlist";
+import styles from "./FriendsList.module.scss";
 
 export const FriendsList = () => {
-  const { data = [] } = useFetchFriends("c849ba0e-1a02-4d1b-8042-01d801e3c7b1");
+  const { data = [] } = useFetchUserlist();
 
   return (
-    <div
-      className="friends"
-      style={{
-        display: "flex",
-        flexDirection: "row",
-        flexWrap: "wrap",
-        columnGap: "20px",
-        paddingInline: 5,
-        paddingBlock: 10,
-      }}
-    >
+    <div className={styles.usersContainer}>
       {data.map((friend) => (
         <FriendItem
           key={friend.user_id}
           friendId={friend.user_id}
           name={`${friend.firstname} ${friend.lastname}`}
-          src={friend.avatar}
+          src={friend.avatar_mini_50}
         />
       ))}
     </div>
