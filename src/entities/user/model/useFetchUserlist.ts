@@ -2,6 +2,7 @@ import { useQuery } from "@tanstack/react-query";
 import { supabaseFetch } from "@/shared/api";
 import {
 
+  ProfilesSchema,
   type Profiles,
 } from "@/shared/api/schemas/userProfileSchema";
 
@@ -14,7 +15,7 @@ export const useFetchUserlist = () => {
         {},
       );
 
-      const usersListData = (await usersRes?.json());
+      const usersListData = ProfilesSchema.parse(await usersRes?.json());
       return usersListData
 
       
