@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom'
 import styles from './FriendItem.module.scss'
-import placeholder from '@/shared/assets/avatar-placeholder.jpg'
+import placeholder from '@/shared/assets/avatar-placeholder-mini.jpg'
 
 
 interface FriendItemProps {

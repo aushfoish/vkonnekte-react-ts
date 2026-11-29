@@ -21,18 +21,7 @@ export const AdminProfileEdit = (props: AdminProfileEdit) => {
         alignItems: "flex-start",
       }}
     >
-      <div style={{ display: "flex", flexDirection: "column" }}>
-        <AdminProfileEditItem
-          label="Ваше текущее фото профиля"
-          id="field-avatar"
-          rows={1}
-          name="avatar"
-          value={editState.values.avatar ?? ""}
-          onChange={(e) => handleInput("avatar", e.currentTarget.value)}
-          placeholder="Добавьте ссылку на ваше фото.."
-        />
-        
-      </div>
+     
       <AdminProfileEditItem
         label="Ваше имя"
         id="field-firstname"
