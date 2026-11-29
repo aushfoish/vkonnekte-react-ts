@@ -5,6 +5,8 @@ import { useAuthStore } from "@/entities/user/model/useAuthStore";
 const NAV_ITEMS = [
   { id: "my-page", label: "Моя Страница" },
   { id: "my-audio", label: "Аудиозаписи" },
+  { id: "users", label: "Другие пользователи"},
+  { id: "feed", label: "Лента постов"}
 ];
 
 export const AppAside = () => {
