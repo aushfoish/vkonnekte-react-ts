@@ -4,7 +4,7 @@ import { UserPostsSchema, type UserPosts} from "@/shared/api/schemas/userPostSch
 
 export const useFetchFeed = () => {
   return useInfiniteQuery<UserPosts>({
-    queryKey: ["posts"],
+    queryKey: ["feedPosts"],
     queryFn: async ({pageParam}) => {
       let url = "/rest/v1/posts?order=date.desc&limit=5&select=*,author:users!author_id(firstname, lastname, avatar_mini_50)"
       if (pageParam) {

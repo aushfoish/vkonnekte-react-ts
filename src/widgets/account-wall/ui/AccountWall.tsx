@@ -5,7 +5,7 @@ export const AccountWall = ({wallId}: {wallId: string}) => {
 
   return (
     <>
-      <WallHeader wallId={wallId}/>
+      <WallHeader/>
 
       <WallContent wallId={wallId}/>
     </>
