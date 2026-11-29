@@ -18,6 +18,7 @@ export const useSelectFirstname = () => useUserProfileData()?.firstname;
 export const useSelectLastname = () => useUserProfileData()?.lastname;
 export const useSelectBio = () => useUserProfileData()?.bio;
 export const useSelectAvatar = () => useUserProfileData()?.avatar;
+export const useSelectMiddleAvatar = () => useUserProfileData()?.avatar_main_page;
 export const useSelectBirthday = () => useUserProfileData()?.birthday;
 export const useSelectCountry = () => useUserProfileData()?.country;
 export const useSelectCity = () => useUserProfileData()?.city;

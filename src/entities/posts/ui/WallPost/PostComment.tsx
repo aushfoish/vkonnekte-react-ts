@@ -2,7 +2,7 @@ import { PostAuthor } from "@/entities/posts/ui/WallPost/PostAuthor";
 import { PostAuthorPic } from "@/entities/posts/ui/WallPost/PostAuthorPic";
 import { PostShareAndDate } from "@/entities/posts/ui/WallPost/PostShareDate";
 import { PostText } from "@/entities/posts/ui/WallPost/PostText";
-import placeholder from "@/shared/assets/1aa4cedee524828a8ac40cb77adfa233.jpg";
+import placeholder from "@/shared/assets/avatar-placeholder-mini.jpg";
 import styles from "./WallPost.module.scss";
 import type { PostCommProps } from "@/shared/api/schemas/postCommSchema";
 import { useAuthStore } from "@/entities/user/model/useAuthStore";

@@ -1,6 +1,6 @@
 import React from "react";
 import styles from "./WallPost.module.scss";
-import placeholder from "@/shared/assets/1aa4cedee524828a8ac40cb77adfa233.jpg";
+import placeholder from "@/shared/assets/avatar-placeholder-mini.jpg";
 
 import type { EditCardProps } from "@/shared/api/schemas/userPostSchema";
 import { PostAuthorPic } from "@/entities/posts/ui/WallPost/PostAuthorPic";

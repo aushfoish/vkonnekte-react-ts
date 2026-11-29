@@ -1,13 +1,13 @@
 import {
-  useSelectAvatar,
   useSelectFirstname,
   useSelectLastname,
+  useSelectMiddleAvatar,
 } from "../../model/useProfileData";
 import styles from "./UserPicture.module.scss";
-import placeholder from "@/shared/assets/avatar-placeholder.jpg";
+import placeholder from "@/shared/assets/avatar-placeholder-usual.jpg";
 
 export const UserPicture = () => {
-  const avatar = useSelectAvatar();
+  const avatar = useSelectMiddleAvatar();
   const firstname = useSelectFirstname();
   const lastname = useSelectLastname();
 

@@ -4,6 +4,8 @@ import styles from "./EditProfileView.module.scss";
 import { handleFileReaderAvatar } from "@/shared/lib/file/useFileReaderAvatars";
 import { useState } from "react";
 import { useUpdateUserpic } from "@/entities/user/model/useUpdateUserpic";
+import placeholder_usual from '@/shared/assets/avatar-placeholder-usual.jpg'
+import placeholder_mini from '@/shared/assets/avatar-placeholder-mini.jpg'
 
 export const AdminProfileView = ({ profile }: { profile: ProfileItem }) => {
   const { mutate: editUserpic } = useUpdateUserpic();
@@ -33,7 +35,7 @@ export const AdminProfileView = ({ profile }: { profile: ProfileItem }) => {
           children={
             profile.avatar ? (
               <img
-                src={`${profile?.avatar}`}
+                src={profile?.avatar ? profile.avatar : placeholder_usual}
                 style={{ maxHeight: 300, maxWidth: 200 }}
               ></img>
             ) : (
@@ -41,8 +43,8 @@ export const AdminProfileView = ({ profile }: { profile: ProfileItem }) => {
             )
           }
         />
-        <img src={`${profile.avatar_main_page}`} style={{maxWidth: 150, maxHeight: 150}} alt="фото, которое видят пользователи на вашей странице"></img>
-        <img src={`${profile.avatar_mini_50}`} style={{maxWidth: 50, maxHeight: 50}} alt="фото, которое видят пользователи в ваших постах и комментариях"></img>
+        <img src={profile?.avatar_main_page ? profile.avatar_main_page : placeholder_usual} style={{maxWidth: 150, maxHeight: 150}} alt="фото, которое видят пользователи на вашей странице"></img>
+        <img src={profile?.avatar_mini_50 ? profile.avatar_mini_50 : placeholder_mini} style={{maxWidth: 50, maxHeight: 50}} alt="фото, которое видят пользователи в ваших постах и комментариях"></img>
         
       </div>
         

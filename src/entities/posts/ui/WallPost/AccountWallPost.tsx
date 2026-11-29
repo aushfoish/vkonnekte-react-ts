@@ -7,7 +7,7 @@ import styles from "./WallPost.module.scss";
 import { useAuthStore } from "@/entities/user/model/useAuthStore";
 import { useParams } from "react-router-dom";
 import { AudioButton } from "@/shared/ui";
-import placeholder from "@/shared/assets/1aa4cedee524828a8ac40cb77adfa233.jpg";
+import placeholder from "@/shared/assets/avatar-placeholder-mini.jpg";
 
 import type { PostCardProps } from "@/shared/api/schemas/userPostSchema";
 import { CommentsBlock } from "@/widgets/comments-block";
