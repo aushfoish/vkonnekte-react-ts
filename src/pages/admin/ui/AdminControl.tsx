@@ -1,7 +1,6 @@
 import { SectionRadio } from "@/shared/ui";
 import { useState } from "react";
 import style from "./AdminControl.module.scss";
-import { AdminPostsTable } from "@/widgets/admin-table-posts/ui/AdminPostsTable";
 import { AdminAudioTable } from "@/widgets/admin-table-audio/ui/AdminAudioTable";
 import { AdminProfileTable } from "@/widgets/admin-table-profile/AdminProfileTable";
 
@@ -14,14 +13,6 @@ export const AdminControl = () => {
       style={{ display: "flex", flexDirection: "column" }}
     >
       <div className={style.controlSection}>
-        <SectionRadio
-          checked={cathegory === "посты"}
-          type="radio"
-          children="посты"
-          id="posts"
-          onChange={() => setCathegory("посты")}
-          value="posts"
-        />
         <SectionRadio
           checked={cathegory === "музыка"}
           type="radio"
@@ -40,7 +31,6 @@ export const AdminControl = () => {
         />
       </div>
 
-      {cathegory === "посты" && <AdminPostsTable />}
       {cathegory === "музыка" && <AdminAudioTable />}
       {cathegory === "анкета" && <AdminProfileTable />}
     </div>

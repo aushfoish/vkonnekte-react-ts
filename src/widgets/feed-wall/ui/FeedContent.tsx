@@ -3,6 +3,7 @@ import { formatDate } from "@/entities/posts/lib/FormatDate";
 import { useDeletePost } from "@/entities/posts/model/posts/useDeletePost";
 import { useFetchFeed } from "@/entities/posts/model/posts/useFeedPosts";
 import { Button } from "@/shared/ui";
+import styles from './FeedContainer.module.scss'
 
 export const FeedContent = () => {
     const { data, fetchNextPage, hasNextPage, isFetchingNextPage } = useFetchFeed();
@@ -24,7 +25,7 @@ export const FeedContent = () => {
           />
         
       ))}
-      {hasNextPage && <Button children="загрузить ещё посты" onClick={fetchNextPage} isLoading={isFetchingNextPage}/>}
+      {hasNextPage && <Button className={styles.loadPostsBtn} children="загрузить ещё посты" onClick={fetchNextPage} isLoading={isFetchingNextPage}/>}
     </>
   );
 }

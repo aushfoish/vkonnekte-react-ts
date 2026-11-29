@@ -7,6 +7,7 @@ import { SkeletonWall } from "@/shared/ui/SkeletonMainPage/SkeletonWall";
 import { WallFetchError } from "@/widgets/account-wall/ui/WallFetchError";
 import { useDeletePost } from "@/entities/posts/model/posts/useDeletePost";
 import { formatDate } from "@/entities/posts/lib/FormatDate";
+import { Button } from "@/shared/ui";
 
 interface WallContentProps {
   wallId: string;
@@ -14,7 +15,7 @@ interface WallContentProps {
 
 export const WallContent = (props: WallContentProps) => {
   const { wallId } = props;
-  const { data = [], isLoading, isError, refetch } = useFetchPosts(wallId);
+  const { data, isLoading, isError, refetch, hasNextPage, isFetchingNextPage, fetchNextPage } = useFetchPosts(wallId);
   const { mutate: deletePost } = useDeletePost();
 
   useWallWebsocket(wallId);
@@ -29,7 +30,7 @@ export const WallContent = (props: WallContentProps) => {
 
   return (
     <div className={styles.wallContent}>
-      {data.map((post) => (
+      {data?.pages?.flatMap(page => page).map(post => (
         <motion.div
           layout
           key={post.id}
@@ -52,7 +53,9 @@ export const WallContent = (props: WallContentProps) => {
             author={post.author}
           />
         </motion.div>
+        
       ))}
+      {hasNextPage && <Button className={styles.loadPostsBtn} onClick={fetchNextPage} children="Показать больше постов" isLoading={isFetchingNextPage}/>}
     </div>
   );
 };
