@@ -1,1 +1,1 @@
-export { FriendsList } from "./ui/FriendsList";
+export { FriendsList } from "./ui/FriendsListNew";
