@@ -18,8 +18,11 @@
 - **Лента постов:** У каждого аккаунта полноценная стена с возможностью писать посты, оставлять комментарии и рисовать граффити, данные о постах транслируются напрямую из таблиц через вебсокеты
   <div align="center">
      <img width="120" height="258" alt="демонстрация ленты постов" src="https://github.com/user-attachments/assets/fed2e6d3-de98-4871-8c0e-ec7d01f536b4" />
-      <img width="450" height="138" alt="демонстрация вебсокетов" src="https://github.com/user-attachments/assets/c2a29e20-4c7b-4d2e-b0da-1dd877fb6965" />
+    <div align="center">
+     <img width="450" height="138" alt="демонстрация вебсокетов" src="https://github.com/user-attachments/assets/c2a29e20-4c7b-4d2e-b0da-1dd877fb6965" />
       <img width="330" height="126" alt="редактирование_поста" src="https://github.com/user-attachments/assets/7168df4c-fbad-439e-a92a-e3c2f19fe7de" />
+  </div>
+      
   </div>
 - **Аудиоплеер:** MP3-плеер на HTML5 Audio API. Воспроизведение не прерывается при переходе между страницами. В панели управления реализована динамическая строка состояния (текущее время воспроизведения, интерактивная полоска хронометража и громкости), данная механика реализована благодаря Zustand
     <div align="center">
