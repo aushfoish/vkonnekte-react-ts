@@ -1,4 +1,5 @@
-<img width="770" height="735" alt="hero-photo" src="https://github.com/user-attachments/assets/750520fa-139f-40d3-b633-57a7eefeb37d" />
+<img width="926" height="883" alt="hero-photo-2" src="https://github.com/user-attachments/assets/ce07e295-84a3-4872-9823-4c8d7d2e6141" />
+
 
 
 # Vkonnekte — Социальная сеть
