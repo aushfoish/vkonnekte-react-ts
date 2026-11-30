@@ -11,7 +11,6 @@ export const useEditPost = () => {
         content: payload.content,
         imageContentSrc: payload.imageContentSrc,
         author_id: currentUserId,
-        wall_id: currentUserId
       };
 
       const response = await supabaseFetch(`/rest/v1/posts?id=eq.${payload.id}`, {

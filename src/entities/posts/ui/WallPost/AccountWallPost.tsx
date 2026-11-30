@@ -14,12 +14,21 @@ import { CommentsBlock } from "@/widgets/comments-block";
 import type { EditState } from "@/features/admin-tab-post-item/schemas/EditPost";
 import { useEditPost } from "@/entities/posts/model/posts/useEditPost";
 import { WallPostEdit } from "@/entities/posts/ui/WallPost/WallPostEdit";
+import { SkeletonPost } from "@/shared/ui/SkeletonMainPage/SkeletonPost";
 
 export const AccountWallPost = React.memo((props: PostCardProps) => {
-  const { id, author_id, content, imageContentSrc, author, date, onDelete } =
-    props;
+  const {
+    id,
+    author_id,
+    content,
+    imageContentSrc,
+    author,
+    date,
+    onDelete,
+    isLoading,
+  } = props;
 
-  const { mutate: editPost } = useEditPost();
+  const { mutate: editPost, isPending } = useEditPost();
 
   const [editState, setEditState] = useState<EditState>({
     isEditing: false,
@@ -50,6 +59,11 @@ export const AccountWallPost = React.memo((props: PostCardProps) => {
 
   const wallIsMine = currentUserId === userId;
   const postIsMine = currentUserId === author_id;
+
+  if (isPending || isLoading) 
+    return (
+      <SkeletonPost />
+    )
 
   if (editState.isEditing === true)
     return (
