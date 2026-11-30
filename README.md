@@ -16,9 +16,11 @@
      <img width="330" height="172" alt="демонстрация навигации по сайту" src="https://github.com/user-attachments/assets/b74cddb1-80b4-4ac0-b38f-30c60f815feb" />
     <img width="330" height="189" alt="редактирование анкеты" src="https://github.com/user-attachments/assets/386d8a52-847b-4461-b55c-233149461ea8" />
   </div>
-- **Лента постов:** У каждого аккаунта полноценная стена с возможностью писать посты, оставлять комментарии и рисовать граффити, данные о постах транслируются напрямую из таблиц через вебсокеты
+- **Лента постов:** У каждого аккаунта полноценная стена с пагинацией и с возможностью писать и редактировать посты, оставлять комментарии и рисовать граффити, данные о постах транслируются напрямую из таблиц через Websockets.
   <div align="center">
      <img width="120" height="258" alt="демонстрация ленты постов" src="https://github.com/user-attachments/assets/fed2e6d3-de98-4871-8c0e-ec7d01f536b4" />
+    <img width="330" height="256" alt="комментирование" src="https://github.com/user-attachments/assets/896ef969-ab40-4982-a968-27bf6c17dafd" />
+
     <div align="center">
      <img width="450" height="138" alt="демонстрация вебсокетов" src="https://github.com/user-attachments/assets/c2a29e20-4c7b-4d2e-b0da-1dd877fb6965" />
       <img width="330" height="126" alt="редактирование_поста" src="https://github.com/user-attachments/assets/7168df4c-fbad-439e-a92a-e3c2f19fe7de" />
