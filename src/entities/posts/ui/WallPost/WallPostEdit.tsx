@@ -5,7 +5,7 @@ import placeholder from "@/shared/assets/avatar-placeholder-mini.jpg";
 import type { EditCardProps } from "@/shared/api/schemas/userPostSchema";
 import { PostAuthorPic } from "@/entities/posts/ui/WallPost/PostAuthorPic";
 import { PostAuthor } from "@/entities/posts/ui/WallPost/PostAuthor";
-import { Button } from "@/shared/ui";
+import { AudioButton, Button } from "@/shared/ui";
 
 export const WallPostEdit = React.memo((props: EditCardProps) => {
   const {
@@ -39,10 +39,13 @@ export const WallPostEdit = React.memo((props: EditCardProps) => {
             authorId={author_id}
           />
 
-          <Button
-            className={styles.option}
+          <AudioButton
+            className={styles.close}
             onClick={onEditStateChange}
-            children="Закрыть форму редактирования"
+            children="Отменить редактирование"
+            id="close-edit-form"
+            ariaLabel="отменить редактирование"
+            title="Отменить редактирование"
           />
         </div>
 

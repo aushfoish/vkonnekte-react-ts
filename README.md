@@ -22,7 +22,7 @@
 
 ---
 
-## 🛠 Технологический стек (Tech Stack)
+## 🛠 Технологический стек
 
 - **Core:** React 19, TypeScript, Vite.
 - **State & Routing:** Zustand, React Router DOM.
@@ -33,7 +33,7 @@
 - **Testing:** Vitest
 
 
-## 🐳 Развертывание и запуск в Docker (Production)
+## 🐳 Развертывание и запуск в Docker
 
 ### 📋 Предварительные требования:
 Наличие установленного Docker Desktop на вашем ПК **[Docker Desktop](https://docker.com)**.
