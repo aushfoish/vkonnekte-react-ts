@@ -1,5 +1,3 @@
-https://github.com/user-attachments/assets/141557a4-95c6-49b8-9eb7-0bf87c978cc2
-
 # Vkonnekte — Социальная сеть
 
 [👉 Ссылка на живой деплой ](https://vkonnekte.vercel.app/profile/c849ba0e-1a02-4d1b-8042-01d801e3c7b1)
@@ -15,10 +13,12 @@ https://github.com/user-attachments/assets/141557a4-95c6-49b8-9eb7-0bf87c978cc2
   <img width="1041" height="466" alt="image" src="https://github.com/user-attachments/assets/d4e0a32c-cd62-428e-a8cf-a3bacd2be99c" />
 
 - **Лента постов:** У каждого аккаунта полноценная стена с возможностью писать посты, оставлять комментарии и рисовать граффити
-  <div display="flex" flex-direction="row"></div>
-   <video src="https://github.com/user-attachments/assets/141557a4-95c6-49b8-9eb7-0bf87c978cc2" autoplay loop muted playsinline alt="бесконечная лента"></video>
-   <video src="https://github.com/user-attachments/assets/b49d2aba-cc65-434f-a386-131806e26b65" autoplay loop muted playsinline alt="редактирование поста"></video>
-   <video src="https://github.com/user-attachments/assets/9fb1c7a3-c171-424b-bbac-16fd5892a194" autoplay loop muted playsinline alt="комментирование"></video>
+  <div display="flex" flex-direction="row">
+    <video src="https://github.com/user-attachments/assets/141557a4-95c6-49b8-9eb7-0bf87c978cc2" autoplay loop muted playsinline alt="бесконечная лента"></video>
+     <video src="https://github.com/user-attachments/assets/b49d2aba-cc65-434f-a386-131806e26b65" autoplay loop muted playsinline alt="редактирование поста"></video>
+     <video src="https://github.com/user-attachments/assets/9fb1c7a3-c171-424b-bbac-16fd5892a194" autoplay loop muted playsinline alt="комментирование"></video>
+  </div>
+   
 
 - **Аудиоплеер:** MP3-плеер на HTML5 Audio API. Воспроизведение не прерывается при переходе между страницами. В панели управления реализована динамическая строка состояния (текущее время воспроизведения, интерактивная полоска хронометража и громкости), данная механика реализована благодаря Zustand
   <img src="/src/assets/readme/image 168.jpg" width="859px" alt="Скриншот страницы с музыкой">
