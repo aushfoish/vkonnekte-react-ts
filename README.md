@@ -10,33 +10,16 @@
 ## 🚀 Функционал
 
 - **Система аккаунтов:** Полноценная система аккаунтов с навигацией между разными пользователями (данные анкеты и стены отображаются по запросу через ID), возможность заполнить анкету и загрузить фото (jpeg only)
-  <img width="1041" height="466" alt="image" src="https://github.com/user-attachments/assets/d4e0a32c-cd62-428e-a8cf-a3bacd2be99c" />
-
 - **Лента постов:** У каждого аккаунта полноценная стена с возможностью писать посты, оставлять комментарии и рисовать граффити
-  <div display="flex" flex-direction="row">
-    <video src="https://github.com/user-attachments/assets/141557a4-95c6-49b8-9eb7-0bf87c978cc2" autoplay loop muted playsinline alt="бесконечная лента"></video>
-     <video src="https://github.com/user-attachments/assets/b49d2aba-cc65-434f-a386-131806e26b65" autoplay loop muted playsinline alt="редактирование поста"></video>
-     <video src="https://github.com/user-attachments/assets/9fb1c7a3-c171-424b-bbac-16fd5892a194" autoplay loop muted playsinline alt="комментирование"></video>
-  </div>
+
    
 
 - **Аудиоплеер:** MP3-плеер на HTML5 Audio API. Воспроизведение не прерывается при переходе между страницами. В панели управления реализована динамическая строка состояния (текущее время воспроизведения, интерактивная полоска хронометража и громкости), данная механика реализована благодаря Zustand
-  <img src="/src/assets/readme/image 168.jpg" width="859px" alt="Скриншот страницы с музыкой">
-
 - **Модуль Граффити:** Кастомный графический редактор на HTML5 Canvas API. Есть возможность настройки цвета, толщины и интенсивности линий, готовые изображения сжимаются при сохранении и публикуются на стене
-  <video src="https://github.com/user-attachments/assets/45f0c36d-7f98-4ec8-ba57-ad00a3b5c6fd" autoplay loop muted playsinline alt="рисование граффити"></video>
-  
 - **Авторизация:** Полноценная авторизация с логином и паролем через JWT-токены с проверкой "свежести" и обновлением
-  <img width="1077" height="369" alt="image" src="https://github.com/user-attachments/assets/0c58f86c-f629-4e04-a450-b8d01e8799db" />
-
 - **UI/UX:** Адаптивная кроссбраузерная верстка с использованием SCSS Modules. Реализована валидация в форме постинга и авторизации (ограничение длины строки, запрет отправки пустых строк и защита от загрузки посторонних файлов на фронтенде и в базе данных). Индикация загрузки через лоадеры и скелетоны.
-  <video src="https://github.com/user-attachments/assets/5fd68d11-dfd9-44c9-a82b-3e793c13084c" autoplay loop muted playsinline alt="адаптив"></video>
-
 - **Оптимизация производительности & Ресайз:** При загрузке фото в профиль и отправке граффити файлы сжимаются с сохранением соотношения сторон для экономии места и повышения производительности сайта.
-  
 - **Обработка ошибок:** при падении сетевых запросов появляется явная индикация ошибок и возможность отправить повторный запрос
-  <img src="/src/assets/readme/image 171.jpg" width="859px" alt="Скриншот примера обработки ошибки fetch'а">
-  
 - **Касчество кода:** Настроены pre-commit хуки через Husky и lint-staged. Код автоматически проходит проверку линтером перед каждым коммитом, что исключает попадание синтаксических ошибок в репозиторий.
 - **Файловая структура проекта:** архитектура файлов разделена на FSD для удобства масштабируемости и поддержки при росте функционала
 
@@ -78,10 +61,15 @@
 
 ## Иллюстрации
 
+<img width="330" height="126" alt="редактирование_поста" src="https://github.com/user-attachments/assets/994ffa17-2d46-4c70-b8b4-6dc458076439" />
+<img width="120" height="258" alt="лента" src="https://github.com/user-attachments/assets/ab29e5bd-e165-411c-b8a7-06ceb9b0bef3" />
+<img width="330" height="256" alt="комментирование" src="https://github.com/user-attachments/assets/896ef969-ab40-4982-a968-27bf6c17dafd" />
+<img width="330" height="189" alt="загрузка_фото" src="https://github.com/user-attachments/assets/386d8a52-847b-4461-b55c-233149461ea8" />
+<img width="330" height="294" alt="граффити" src="https://github.com/user-attachments/assets/1df8e9cd-83af-4e60-871f-e2b8af6f1467" />
+<img width="450" height="138" alt="вебсокеты" src="https://github.com/user-attachments/assets/f7b2281c-81c7-4350-adff-f59d0f05c314" />
+<img width="350" height="130" alt="валидация" src="https://github.com/user-attachments/assets/20b9f144-485c-465c-8c0f-6b7b668ac29f" />
+<img width="350" height="157" alt="адаптив" src="https://github.com/user-attachments/assets/ffad026d-cb52-4513-a187-8af6d790fc51" />
 
-<video src="https://github.com/user-attachments/assets/6160d043-cc76-4ed6-ba93-c13e85bbe08d" autoplay loop muted playsinline alt="редактирование анкеты"></video>
-<video src="https://github.com/user-attachments/assets/5c43b5da-519b-439f-8466-de1564603f18" autoplay loop muted playsinline alt="демонстрация вебсокетов"></video>
-<video src="https://github.com/user-attachments/assets/454cd17c-35d4-4b7f-87cc-f3f7b1ee9b6c" autoplay loop muted playsinline alt="валидация полей"></video>
 
 
 
