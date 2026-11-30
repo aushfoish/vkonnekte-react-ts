@@ -1,4 +1,4 @@
-<img width="926" height="883" alt="hero-photo-2" src="https://github.com/user-attachments/assets/ce07e295-84a3-4872-9823-4c8d7d2e6141" />
+<img width="1011" height="892" alt="hero-photo-2" src="https://github.com/user-attachments/assets/aefac709-137c-40fb-9d5b-71ab41262464" />
 
 
 
