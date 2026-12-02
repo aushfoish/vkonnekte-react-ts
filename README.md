@@ -69,3 +69,4 @@
 - **Styles & DevTools:** SCSS Modules, Git/GitHub (GitHub Pages).
 - **CI/CD & Quality Control:** Husky, lint-staged, ESLint
 - **Testing:** Vitest
+
