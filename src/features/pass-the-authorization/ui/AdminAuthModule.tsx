@@ -10,7 +10,8 @@ export const AdminAuthModule = () => {
   const isLogining = useAuthStore((state) => state.isUserLoggining)
   const isError = useAuthStore((state) => state.authError)
   
-  const handleSubmit = () => {
+  const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
     signAsAdmin(username, password);
   };
 
@@ -68,7 +69,7 @@ export const AdminAuthModule = () => {
             type="submit"
             className={styles.auth}
             children={isLogining ? <Loader /> : "Войти"}
-            onClick={handleSubmit}
+            onClick={() => handleSubmit}
           />
 
           {/* <Modal_button

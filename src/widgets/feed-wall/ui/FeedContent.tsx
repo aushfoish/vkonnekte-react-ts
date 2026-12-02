@@ -4,6 +4,7 @@ import { useDeletePost } from "@/entities/posts/model/posts/useDeletePost";
 import { useFetchFeed } from "@/entities/posts/model/posts/useFeedPosts";
 import { Button } from "@/shared/ui";
 import styles from './FeedContainer.module.scss'
+import { CommentsBlock } from "@/widgets/comments-block";
 
 export const FeedContent = () => {
     const { data, fetchNextPage, hasNextPage, isFetchingNextPage } = useFetchFeed();
@@ -13,6 +14,7 @@ export const FeedContent = () => {
       {data?.pages?.flatMap(page => page).map(post => (
         
           <AccountWallPost
+            commentsSlot={<CommentsBlock className={styles.commentSection} id={post.id}/>}
             key={post.id}
             onDelete={() => deletePost(post.id)}
             id={post.id}

@@ -70,4 +70,3 @@
 - **CI/CD & Quality Control:** Husky, lint-staged, ESLint
 - **Testing:** Vitest
 
-

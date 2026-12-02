@@ -7,6 +7,7 @@ import { useState } from "react";
 import styles from "./GraffityUI.module.scss";
 import { useSendGraffity } from "@/entities/posts/model/posts/useSendGraffity";
 import { useParams } from "react-router-dom";
+import { useAuthStore } from "@/entities/user/model/useAuthStore";
 
 interface GraffityModalProps {
   onCloseModal: (value: boolean) => void;
@@ -20,6 +21,8 @@ export const GraffityModal = (props: GraffityModalProps) => {
   const [globalAlpha, setGlobalAlpha] = useState(0.7);
   const {userId} = useParams()
   const { mutate: sendGraffity, isPending } = useSendGraffity();
+
+  const currentUserId = useAuthStore((state) => state.currentUserId)
 
   const { canvasRef, ctxClear } = useCanvasDrawing({
     strokeStyle,
@@ -39,7 +42,8 @@ export const GraffityModal = (props: GraffityModalProps) => {
         sendGraffity(
           {
             readyBlob: readyBlob,
-            wallId: userId
+            wallId: userId,
+            authorId: currentUserId
           },
           {
             onSuccess: () => {

@@ -6,11 +6,10 @@ export const useEditPost = () => {
   const queryClient = useQueryClient()
   return useMutation({
     mutationFn: async (payload: Partial<UserPost> & {id: number}) => {
-      const currentUserId = localStorage.getItem('current_user_id')
       const updatedPost = {
         content: payload.content,
         imageContentSrc: payload.imageContentSrc,
-        author_id: currentUserId,
+        author_id: payload.author_id,
       };
 
       const response = await supabaseFetch(`/rest/v1/posts?id=eq.${payload.id}`, {
