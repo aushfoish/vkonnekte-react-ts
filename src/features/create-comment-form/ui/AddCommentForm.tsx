@@ -9,6 +9,7 @@ import { lazy, useState } from "react";
 import styles from "./CreatePost.module.scss";
 import { useSendComment } from "@/entities/posts/model/comments/useSendComment";
 import { CommentSchema } from "@/shared/api/schemas/commentFormSchema";
+import { useAuthStore } from "@/entities/user/model/useAuthStore";
 
 interface AddCommentForm {
   postId: number;
@@ -19,6 +20,8 @@ export const AddCommentForm = (props: AddCommentForm) => {
   const [error, setError] = useState<string | null>(null);
   const [text, setText] = useState("");
   const { mutate: sendComm } = useSendComment(postId);
+
+  const currentUserId = useAuthStore((state) => state.currentUserId)
 
   const handleSubmit = (e?: React.SubmitEvent<HTMLFormElement>) => {
     e?.preventDefault();
@@ -31,6 +34,7 @@ export const AddCommentForm = (props: AddCommentForm) => {
           {
             content: text,
             postId: postId,
+            authorId: currentUserId
           },
           {
             onSuccess: () => {

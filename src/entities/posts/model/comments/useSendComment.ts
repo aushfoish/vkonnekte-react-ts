@@ -7,15 +7,13 @@ export const useSendComment = (postId: number) => {
   return useMutation({
     mutationFn: async (payload: {
       content: string;
-      // contentPicture: string;
-      postId: number
+      postId: number;
+      authorId: string | null;
     }) => {
-      const authorId = localStorage.getItem('current_user_id')
-
+      if (!payload.authorId) throw new Error("Вы не авторизованы")
       const newPost: commentToSend = {
         content: payload.content,
-        // imageContentSrc: payload.contentPicture,
-        author_id: authorId,
+        author_id: payload.authorId,
         post_id: payload.postId,
       };
 

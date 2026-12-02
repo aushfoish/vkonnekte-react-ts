@@ -7,8 +7,10 @@ export const useSendGraffity = () => {
   return useMutation({
     mutationFn: async (payload: {
       readyBlob: Blob,
-      wallId: string
+      wallId: string,
+      authorId: string | null,
     }) => {
+      if (!payload.authorId) throw new Error('Вы не авторизовались!')
       const bucket =
         "https://tyekwqioulapfagzpswr.supabase.co/storage/v1/object/pictures";
 
@@ -17,13 +19,12 @@ export const useSendGraffity = () => {
         throw new Error("Не удалось загрузить граффити в хранилище");
       }
 
-      const currentUserId = localStorage.getItem('current_user_id')
       
 
       const newPost: postToSend = {
         content: "",
         imageContentSrc: blobUrl,
-        author_id: currentUserId,
+        author_id: payload.authorId,
         wall_id: payload.wallId
       };
 

@@ -62,7 +62,7 @@ export const AddPostForm = () => {
               <GraffityModal onCloseModal={() => setModalOpened(false)} />
             }
             id="canvas"
-            label="Ваше граффити на стену Романа Саныча"
+            label="Нарисовать граффити"
           />
         )}
       </AnimatePresence>
