@@ -12,7 +12,7 @@ export const useFetchMusic = () => {
         "https://tyekwqioulapfagzpswr.supabase.co/rest/v1/tracks", {
       });
       if (!playlistRes?.ok) {
-        throw new Error("Произошла чудовищная ошибка!!!");
+        throw new Error("Ошибка загрузки данных");
       }
 
       const playlistData = MusicItemsSchema.parse(await playlistRes.json());

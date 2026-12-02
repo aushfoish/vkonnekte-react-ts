@@ -8,6 +8,7 @@ import { WallFetchError } from "@/widgets/account-wall/ui/WallFetchError";
 import { useDeletePost } from "@/entities/posts/model/posts/useDeletePost";
 import { formatDate } from "@/entities/posts/lib/FormatDate";
 import { Button } from "@/shared/ui";
+import { CommentsBlock } from "@/widgets/comments-block";
 
 interface WallContentProps {
   wallId: string;
@@ -25,7 +26,7 @@ export const WallContent = (props: WallContentProps) => {
   }
 
   if (isError) {
-    <WallFetchError refetch={refetch} />;
+    return <WallFetchError refetch={refetch} />;
   }
 
   return (
@@ -43,6 +44,7 @@ export const WallContent = (props: WallContentProps) => {
           }}
         >
           <AccountWallPost
+            commentsSlot={<CommentsBlock className={styles.commentSection} id={post.id}/>}
             onDelete={() => deletePost(post.id)}
             id={post.id}
             content={post.content}

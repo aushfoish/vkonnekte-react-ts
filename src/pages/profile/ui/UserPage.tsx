@@ -8,16 +8,9 @@ import { useParams } from "react-router-dom";
 
 export const UserPage = () => {
   const { userId } = useParams();
-  // const currentUserId = useAuthStore.getState().currentUserId
 
   const { isLoading, profile, isFetchPositive, refetch } =
     useFetchProfile(userId);
-
-  // if (!currentUserId) {
-  //   return (
-  //     <Navigate to={`/auth`} />
-  //   )
-  // }
 
   if (!profile && isFetchPositive === false)
     return (

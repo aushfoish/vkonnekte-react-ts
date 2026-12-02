@@ -4,14 +4,9 @@ import { useState } from "react";
 import { signAsAdmin } from "@/entities/user/model/signAsAdmin";
 import { useAuthStore } from "@/entities/user/model/useAuthStore";
 
-// interface AdminAuthModule {
-//   onClose: () => void;
-// }
-
 export const AdminAuthModule = () => {
   const [username, setUsername] = useState("");
   const [password, setPassword] = useState("");
-  // const anonymous = useAuthStore((state) => state.anonymous);
   const isLogining = useAuthStore((state) => state.isUserLoggining)
   const isError = useAuthStore((state) => state.authError)
   
@@ -84,14 +79,7 @@ export const AdminAuthModule = () => {
             }}
             btnLabel="Регистрация"
           /> */}
-          {/* <Modal_button
-            type="button"
-            className={styles.option}
-            onClick={() => {
-              anonymous();
-            }}
-            btnLabel='Режим "Гостя"'
-          /> */}
+          
         </div>
       </div>
     </form>

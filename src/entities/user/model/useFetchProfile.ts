@@ -13,7 +13,7 @@ export const useFetchProfile = (userId: string | undefined) => {
         }),
       ]);
       if (!profileRes?.ok) {
-        throw new Error("Произошла чудовищная ошибка!!!")
+        throw new Error("Ошибка при загрузке профиля")
       }
 
       const profileData = ProfilesSchema.parse(await profileRes.json())

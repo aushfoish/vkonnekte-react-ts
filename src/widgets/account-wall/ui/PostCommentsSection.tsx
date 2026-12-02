@@ -1,4 +1,4 @@
-import { CommentariesContent } from "@/widgets/account-wall/ui/CommentariesContent";
+import { CommentariesContent } from "@/widgets/comments-block/ui/CommentariesContent";
 
 export const PostCommentaries = ({postId}: {postId: number}) => {
 

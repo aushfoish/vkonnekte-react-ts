@@ -61,30 +61,8 @@ export const useAuthStore = create<useAuthStore>((set) => ({
     set({ userPic: url });
   },
 
-  // authCheck: () => {
-  //   const savedData = localStorage.getItem("userdata");
-  //   if (!savedData) return false;
-  //   try {
-  //     set({isUserLoggining: true})
-  //     const dataParse = JSON.parse(savedData) as UserData;
-  //     set({
-  //       userName: dataParse.userName || "",
-  //       userPic: dataParse.userPic || "",
-  //       userIsLogged: dataParse.userIsLogged,
-  //       isUserLoggining: false
-  //     });
-
-  //     return true;
-  //   } catch (error) {
-  //     console.error(error instanceof Error ? error.message : "invalid JSON");
-  //     localStorage.removeItem("userdata");
-  //     set({isUserLoggining: false})
-  //     return false;
-  //   }
-  // },
 
   adminAuthCheck: () => {
-    
     const currentUser = localStorage.getItem("current_user_id");
     if (!currentUser) return false;
     try {

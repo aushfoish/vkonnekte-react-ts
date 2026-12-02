@@ -16,6 +16,7 @@ import styles from "./CreatePost.module.scss";
 import { useSendPost } from "@/entities/posts/model/posts/useSendPost";
 import { useParams } from "react-router-dom";
 import { PostSchema } from "@/shared/api/schemas/wallFormSchema";
+import { useAuthStore } from "@/entities/user/model/useAuthStore";
 
 export const AddPostForm = () => {
   const [modalOpened, setModalOpened] = useState(false);
@@ -23,6 +24,8 @@ export const AddPostForm = () => {
   const [error, setError] = useState<string | null>(null);
   const { mutate: sendPost, isPending } = useSendPost();
   const { userId } = useParams();
+
+  const currentUserId = useAuthStore((state) => state.currentUserId)
 
   const handleSubmit = (e: React.SubmitEvent<HTMLFormElement>) => {
     e?.preventDefault();
@@ -36,6 +39,7 @@ export const AddPostForm = () => {
             content: inputPost,
             contentPicture: "",
             wallId: userId,
+            authorId: currentUserId,
           },
           {
             onSuccess: () => {
