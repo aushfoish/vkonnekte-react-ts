@@ -32,7 +32,8 @@ export type SentPost = z.infer<typeof PostToEditSchema>
 export interface PostCardProps extends UserPost {
     onDelete?: () => void;
     onEdit?: () => void;
-    isLoading?: boolean
+    isLoading?: boolean;
+    commentsSlot?: React.ReactNode
     
 }
 

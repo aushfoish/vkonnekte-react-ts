@@ -1,5 +1,5 @@
 import { AddCommentForm } from "@/features/create-comment-form/ui/AddCommentForm"
-import { CommentariesContent } from "@/widgets/account-wall/ui/CommentariesContent"
+import { CommentariesContent } from "@/widgets/comments-block/ui/CommentariesContent"
 
 interface commentsBlockProps {
     className: string,

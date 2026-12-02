@@ -7,14 +7,14 @@ export const useSendPost = () => {
     mutationFn: async (payload: {
       content: string;
       contentPicture: string;
-      wallId: string
+      wallId: string;
+      authorId: string | null
     }) => {
-      const authorId = localStorage.getItem('current_user_id')
-
+      if (!payload.authorId) throw new Error("Пользователь не авторизован")
       const newPost: postToSend = {
         content: payload.content,
         imageContentSrc: payload.contentPicture,
-        author_id: authorId,
+        author_id: payload.authorId,
         wall_id: payload.wallId,
       };
 

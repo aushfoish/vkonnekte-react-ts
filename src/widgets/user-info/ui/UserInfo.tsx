@@ -13,6 +13,7 @@ import {
   ContactsInfoCheck,
 } from "@/entities/user/model/useProfileData";
 import { useParams } from "react-router-dom";
+import { EditProfile } from "@/features/follow-to-user";
 
 export const UserInfo = () => {
   const personalInfo = PersonalInfoCheck();
@@ -24,7 +25,7 @@ export const UserInfo = () => {
 
   return (
     <div className={styles.userInfo}>
-      <AccountBio />
+      <AccountBio actionSlot={<EditProfile />}/>
 
       <AccountPersonal />
 

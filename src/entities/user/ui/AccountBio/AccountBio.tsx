@@ -1,4 +1,3 @@
-import { EditProfile } from "@/features/follow-to-user/ui/EditProfile";
 import {
   useSelectBio,
   useSelectFirstname,
@@ -6,7 +5,16 @@ import {
 } from "../../model/useProfileData";
 import styles from "./AccountBio.module.scss";
 
-export const AccountBio = () => {
+interface Props {
+  actionSlot?: React.ReactNode
+}
+
+export const AccountBio = (props: Props) => {
+
+  const {
+    actionSlot
+  } = props
+
   const firstname = useSelectFirstname();
   const lastname = useSelectLastname();
   const bioSelector = useSelectBio();
@@ -25,7 +33,7 @@ export const AccountBio = () => {
           <h2 className={styles.accountName}>{fullname}</h2>
           <p className={styles.bio}>{bio}</p>
         </div>
-        <EditProfile />
+        {actionSlot}
       </div>
     );
 };
